@@ -1,10 +1,10 @@
-# 🌐 Adarsh Agrahari — Personal Portfolio Website
+# 🌐 Aditya Chandra Sahu — Personal Portfolio Website
 
-> Personal portfolio website showcasing projects, skills, and experience. Built with HTML, CSS, and JavaScript featuring dark/light mode, smooth scroll animations, and a fully responsive design.
+> Personal portfolio website showcasing projects, skills, and experience. Built with HTML, CSS, and JavaScript featuring dark/light mode, smooth scroll animations, interactive skill cards, and a fully responsive design with glassmorphism UI elements.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-0057FF?style=for-the-badge&logo=vercel&logoColor=white)](https://adarsh-portfolio-gamma-rose.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Adarsh--dev--04-181717?style=for-the-badge&logo=github)](https://github.com/Adarsh-dev-04)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Adarsh%20Agrahari-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/adarsh-agrahari-366727234/)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-4F46E5?style=for-the-badge&logo=vercel&logoColor=white)](https://future-fs-01.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-adityasahu14-181717?style=for-the-badge&logo=github)](https://github.com/adityasahu14/FUTURE_FS_01)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya%20Chandra%20Sahu-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aditya-chandra-sahu-8272093b2)
 
 ---
 
@@ -18,10 +18,12 @@
 
 - 🌙 **Dark / Light Mode** — Toggle with persistent preference via `localStorage`
 - 🖱️ **Custom Cursor** — Smooth animated cursor with hover effects
-- 🎞️ **Scroll Reveal Animations** — Sections animate in as you scroll
+- 🎞️ **Scroll Reveal Animations** — Sections animate in as you scroll with fade & slide effects
+- 🪟 **Glassmorphism UI** — Modern frosted glass effect on buttons and cards
+- 🎯 **Interactive Skills** — Click to expand/collapse skill categories for better organization
 - 📱 **Fully Responsive** — Works seamlessly on mobile, tablet, and desktop
-- 🎨 **Creative Design** — Editorial typography with electric blue accents
-- 📬 **Contact Form** — Functional form with validation and success feedback
+- 🎨 **Modern Minimalist Design** — Slate blue accents with neutral color palette
+- 📬 **Contact Cards Grid** — Beautiful card-based contact display with quick links
 - ⚡ **No Frameworks** — Pure HTML, CSS & JavaScript — zero dependencies
 
 ---
@@ -29,11 +31,12 @@
 ## 🗂️ Project Structure
 
 ```
-portfolio/
+FUTURE_FS_01/
 ├── index.html      # Main HTML structure & markup
 ├── style.css       # All styles, animations & responsive design
-├── script.js       # Interactivity — cursor, toggle, scroll reveal, form
-└── photo.jpg       # Profile photo
+├── script.js       # Interactivity — cursor, toggle, scroll reveal, skills
+├── photo.jpeg      # Profile photo
+└── README.md       # This file
 ```
 
 ---
@@ -44,12 +47,12 @@ portfolio/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Adarsh-dev-04/portfolio.git
+   git clone https://github.com/adityasahu14/FUTURE_FS_01.git
    ```
 
 2. **Navigate into the folder**
    ```bash
-   cd portfolio
+   cd FUTURE_FS_01
    ```
 
 3. **Open in browser**
@@ -66,11 +69,11 @@ portfolio/
 
 | Section | Description |
 |---------|-------------|
-| **Hero** | Introduction with name, tagline, stats and profile photo |
-| **About** | Background, personal info, education and achievements |
-| **Skills** | Tech stack grouped by category |
-| **Projects** | Showcase of 5 real-world projects with tech tags |
-| **Contact** | Contact form + links to email, LinkedIn, GitHub, phone |
+| **Hero** | Centered introduction with name, tagline, and key stats (CGPA & Projects) |
+| **About** | Three-column layout: bio, personal info, and education details |
+| **Skills** | Interactive skill groups organized by category — click to expand/collapse |
+| **Projects** | Showcase of 2 real-world projects with tech tags and GitHub links |
+| **Contact** | Contact cards grid with direct links to email, LinkedIn, GitHub, and phone |
 
 ---
 
@@ -79,20 +82,33 @@ portfolio/
 | Layer | Technology |
 |-------|-----------|
 | Markup | HTML5 |
-| Styling | CSS3 (Custom Properties, Grid, Flexbox, Animations) |
+| Styling | CSS3 (Custom Properties, Grid, Flexbox, Animations, Glassmorphism) |
 | Logic | Vanilla JavaScript (ES6+) |
 | Fonts | Cormorant Garamond · Cabinet Grotesk · DM Mono |
-| Deployment | Vercel / Netlify |
+| Deployment | Vercel / Netlify / GitHub Pages |
+
+---
+
+## 💻 Skills Featured
+
+**Languages:** Java, JavaScript, TypeScript, C, C++, SQL
+
+**Frontend:** HTML5, CSS3, Tailwind CSS
+
+**Backend:** Node.js, Express.js, REST APIs, JWT Auth
+
+**Database:** MongoDB, Mongoose, MySQL
+
+**Concepts:** DSA, OOP, DBMS, OS, System Design
+
+**Tools:** Git & GitHub, Docker, VS Code, Vercel, Render
 
 ---
 
 ## 📦 Projects Showcased
 
-- 🟦 **Resume Builder** — Full-stack MERN app with JWT auth and PDF export
-- 🟨 **SwiftCart** — Modular e-commerce app with cart and LocalStorage
-- 🟦 **Job Portal** — Role-based job listing and application platform
-- 🟣 **Client Lead Management** — CRM-style MERN app (Future Interns)
-- 🟣 **Portfolio Website** — This very site (Future Interns)
+1. 🟣 **Client Lead Management** — CRM-style MERN app (Future Interns)
+2. 🟣 **Portfolio Website** — This very site (Future Interns)
 
 ---
 
@@ -100,9 +116,19 @@ portfolio/
 
 This site can be deployed for free on:
 
-- **[Vercel](https://vercel.com)** — Drag & drop the folder or connect your GitHub repo
-- **[Netlify](https://netlify.com)** — Drop the folder on the Netlify dashboard
-- **GitHub Pages** — Push to a repo and enable Pages in settings
+- **[Vercel](https://vercel.com)** — Recommended for fast deployment
+- **[Netlify](https://netlify.com)** — Drag & drop deployment
+- **[GitHub Pages](https://pages.github.com)** — Push to repo and enable Pages
+
+---
+
+## 👨‍💼 About Me
+
+I'm **Aditya Chandra Sahu**, a passionate BCA student in my third year at **Integral University, Lucknow**. I build full-stack applications with real users in mind, from authentication flows to database design to polished UIs. My journey began with curiosity — picking up Java, then diving deep into the MERN stack.
+
+**Current CGPA:** 8.4 / 10
+
+**Open to:** Internships & Full-time Roles
 
 ---
 
@@ -110,9 +136,11 @@ This site can be deployed for free on:
 
 | Platform | Link |
 |----------|------|
-| 📧 Email | adarshagrahari9838@gmail.com |
-| 💼 LinkedIn | [Adarsh Agrahari](https://www.linkedin.com/in/adarsh-agrahari) |
-| 🐙 GitHub | [Adarsh-dev-04](https://github.com/Adarsh-dev-04) |
+| 📧 Email | [adityasahu1414@gmail.com](mailto:adityasahu1414@gmail.com) |
+| 💼 LinkedIn | [Aditya Chandra Sahu](https://www.linkedin.com/in/aditya-chandra-sahu-8272093b2) |
+| 🐙 GitHub | [adityasahu14](https://github.com/adityasahu14) |
+| 📱 Phone | [+91-9721980921](tel:+919721980921) |
+| 📍 Location | Lucknow, Uttar Pradesh |
 
 ---
 
@@ -122,4 +150,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-<p align="center">Designed & Built with ❤️ by <strong>Adarsh Agrahari</strong> · Lucknow, India 🇮🇳</p>
+<p align="center">Designed & Built with ❤️ by <strong>Aditya Chandra Sahu</strong> · Lucknow, India 🇮🇳</p>
