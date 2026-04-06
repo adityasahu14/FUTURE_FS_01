@@ -57,7 +57,7 @@ document.querySelectorAll(".reveal").forEach(function(el) {
 });
 
 // ── Contact Form ──
-document.getElementById("submitBtn").addEventListener("click", function() {
+document.getElementById("submitBtn")?.addEventListener("click", function() {
   var name  = document.getElementById("fname").value.trim();
   var email = document.getElementById("femail").value.trim();
   var msg   = document.getElementById("fmessage").value.trim();
@@ -72,4 +72,11 @@ document.getElementById("submitBtn").addEventListener("click", function() {
   setTimeout(function() {
     document.getElementById("formSuccess").style.display = "none";
   }, 5000);
+});
+
+// ── Interactive Skills ──
+document.querySelectorAll(".skill-group").forEach(function(group) {
+  group.addEventListener("click", function() {
+    this.classList.toggle("collapsed");
+  });
 });
